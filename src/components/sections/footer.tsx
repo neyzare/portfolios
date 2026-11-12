@@ -8,7 +8,7 @@ export function Footer() {
         <p className="font-medium text-foreground">
           Lucas Narguet <span className="text-blue-500">.</span>
         </p>
-        <p>Fait main — 2026</p>
+        <p>Fait main - 2026</p>
         <div className="flex gap-4">
           <a
             href="https://www.linkedin.com/in/lucas-narguet-826458294/"
@@ -27,7 +27,7 @@ export function Footer() {
             GitHub
           </a>
           <a
-            href="mailto:lucas.narguet451@email.com"
+            href="mailto:lucas.narguet451@gmail.com"
             className="hover:text-foreground transition-colors"
           >
             Email

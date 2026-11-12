@@ -15,7 +15,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Lucas Narguet — Portfolio",
+  title: "Lucas Narguet - Portfolio",
   description:
     "Portfolio de Lucas Narguet, étudiant en Bachelor Développeur Concepteur d'Applications.",
   verification: {

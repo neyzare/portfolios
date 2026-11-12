@@ -13,7 +13,7 @@ export function ProfileSection() {
         transition={{ duration: 0.6 }}
       >
         <p className="text-sm font-medium uppercase tracking-widest text-blue-500">
-          01 — À propos
+          01 - À propos
         </p>
         <h2 className="mt-2 text-4xl font-bold tracking-tight sm:text-5xl">
           Mon Profil
@@ -67,10 +67,10 @@ export function ProfileSection() {
                 <Linkedin size={16} /> LinkedIn
               </a>
               <a
-                href="mailto:lucas.narguetdev@proton.me"
+                href="mailto:lucas.narguet451@gmail.com"
                 className="inline-flex items-center gap-2 text-sm text-blue-500 hover:underline"
               >
-                <Mail size={16} />lucas.narguetdev@proton.me
+                <Mail size={16} />lucas.narguet451@gmail.com
               </a>
             </div>
           </div>

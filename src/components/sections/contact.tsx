@@ -14,7 +14,7 @@ export function ContactSection() {
         transition={{ duration: 0.6 }}
       >
         <p className="text-sm font-medium uppercase tracking-widest text-blue-500">
-          05 — Me contacter
+          05 - Me contacter
         </p>
         <h2 className="mt-2 text-4xl font-bold tracking-tight sm:text-5xl">
           Contact
@@ -29,7 +29,7 @@ export function ContactSection() {
 
           <div className="mt-8 grid gap-4 sm:grid-cols-3">
             <a
-              href="mailto:lucas.narguet451@email.com"
+              href="mailto:lucas.narguet451@gmail.com"
               className="group flex items-center gap-3 rounded-xl border border-border/50 bg-card/50 p-5 backdrop-blur-sm transition-all hover:border-blue-500/30 hover:bg-blue-500/5"
             >
               <div className="rounded-lg bg-blue-500/10 p-2.5">
@@ -84,7 +84,7 @@ export function ContactSection() {
 
           <div className="mt-8">
             <Button size="lg" className="bg-blue-600 hover:bg-blue-700 text-white" asChild>
-              <a href="mailto:lucas.narguet@email.com">
+              <a href="mailto:lucas.narguet451@gmail.com">
                 <Mail size={16} className="mr-2" /> Envoyer un email
               </a>
             </Button>

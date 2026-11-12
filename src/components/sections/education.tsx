@@ -53,7 +53,7 @@ export function EducationSection() {
         transition={{ duration: 0.6 }}
       >
         <p className="text-sm font-medium uppercase tracking-widest text-blue-500">
-          03 — Formation
+          03 - Formation
         </p>
         <h2 className="mt-2 text-4xl font-bold tracking-tight sm:text-5xl">
           Mon Parcours

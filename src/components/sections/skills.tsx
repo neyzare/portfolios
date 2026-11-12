@@ -38,7 +38,7 @@ export function SkillsSection() {
         transition={{ duration: 0.6 }}
       >
         <p className="text-sm font-medium uppercase tracking-widest text-blue-500">
-          02 — Savoir-faire
+          02 - Savoir-faire
         </p>
         <h2 className="mt-2 text-4xl font-bold tracking-tight sm:text-5xl">
           Compétences

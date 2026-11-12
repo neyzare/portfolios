@@ -63,7 +63,7 @@ export function HeroSection() {
             <span className="ml-0.5 inline-block h-5 w-0.5 animate-pulse bg-blue-500" />
           </div>
           <p className="mt-6 max-w-lg text-base leading-relaxed text-muted-foreground">
-            Étudiant en Bachelor Développeur Concepteur d&apos;Applications —
+            Étudiant en Bachelor Développeur Concepteur d&apos;Applications.
             Passionné par le développement informatique, la conception des solutions prospères et durables dans le temps.
           </p>
           <div className="mt-8 flex gap-8">
@@ -91,7 +91,7 @@ export function HeroSection() {
               Voir mes projets
             </Button>
             <Button size="lg" variant="outline" asChild>
-              <a href="/cv.pdf" target="_blank" rel="noopener noreferrer">
+              <a href="/cv/CV_Lucas_Narguet.pdf" download rel="noopener noreferrer">
                 <Download size={16} className="mr-2" />
                 Télécharger mon CV
               </a>
@@ -120,7 +120,7 @@ export function HeroSection() {
               <span className="h-3 w-3 rounded-full bg-[#febc2e]" />
               <span className="h-3 w-3 rounded-full bg-[#28c840]" />
               <span className="ml-3 text-xs text-white/40 font-mono">
-                terminal — lucas@portfolio
+                terminal - lucas@portfolio
               </span>
             </div>
             <div className="p-5 font-mono text-sm leading-relaxed">

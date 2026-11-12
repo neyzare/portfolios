@@ -17,21 +17,12 @@ type Project = {
 
 const projects: Project[] = [
   {
-    title: "Organiser — Application de Gestion",
+    title: "Organiser - Application de Gestion",
     description:
       "Application web complète de gestion avec authentification, CRUD et dashboard. Développée dans le cadre de ma formation.",
     category: "formation",
     tags: ["React", "Node.js", "PostgreSQL", "Express"],
     github: "#",
-  },
-  {
-    title: "Smash-food",
-    description:
-      "site de fast-food développé dans le cadre de ma formation, avec une interface moderne et des fonctionnalités de commande en ligne.",
-    category: "formation",
-    tags: ["PHP", "MYSQL"],
-    github: "#",
-    demo: "#",
   },
   {
     title: "Portfolio Personnel",
@@ -51,7 +42,7 @@ const projects: Project[] = [
     github: "#",
   },
   {
-    title: "Finantrack — Application de Suivi Financier",
+    title: "Finantrack - Application de Suivi Financier",
     description:
       "Application mobile cross-platform avec interface intuitive et fonctionnalités hors-ligne.",
     category: "personnel",
@@ -103,7 +94,7 @@ export function ProjectsSection() {
         transition={{ duration: 0.6 }}
       >
         <p className="text-sm font-medium uppercase tracking-widest text-blue-500">
-          04 — Réalisations
+          04 - Réalisations
         </p>
         <h2 className="mt-2 text-4xl font-bold tracking-tight sm:text-5xl">
           Projets

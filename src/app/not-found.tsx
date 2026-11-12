@@ -19,7 +19,7 @@ export default function NotFound() {
           <span className="h-3 w-3 rounded-full bg-[#febc2e]" />
           <span className="h-3 w-3 rounded-full bg-[#28c840]" />
           <span className="ml-3 text-xs text-white/40 font-mono">
-            error — 404
+            error - 404
           </span>
         </div>
         <div className="space-y-4 p-6 font-mono text-sm">
