@@ -3,12 +3,13 @@
 import { useEffect, useState } from "react";
 import { motion } from "framer-motion";
 import { Button } from "@/components/ui/button";
-import { ArrowDown, Download, Linkedin } from "lucide-react";
+import { ArrowDown, CalendarCheck, Linkedin } from "lucide-react";
 
 const roles = [
-  "Développeur Full-Stack",
-  "Concepteur d'Applications",
-  "Passionné de Tech",
+  "Développeur web freelance",
+  "API REST professionnelles",
+  "Boutiques Shopify",
+  "Applications web sur mesure",
 ];
 
 export function HeroSection() {
@@ -50,30 +51,32 @@ export function HeroSection() {
           transition={{ duration: 0.7 }}
           className="flex flex-col justify-center"
         >
-          <p className="mb-4 text-sm font-medium uppercase tracking-widest text-blue-500">
-            Portfolio
+          <p className="mb-4 text-sm font-medium uppercase tracking-widest text-blue-600">
+            Développeur web freelance
           </p>
           <h1 className="text-5xl font-bold leading-tight tracking-tight sm:text-6xl lg:text-7xl">
             Lucas
             <br />
-            <span className="text-blue-500">Narguet</span>
+            <span className="text-blue-600">Narguet</span>
           </h1>
           <div className="mt-4 flex h-8 items-center font-mono text-lg text-muted-foreground">
             <span>{text}</span>
             <span className="ml-0.5 inline-block h-5 w-0.5 animate-pulse bg-blue-500" />
           </div>
           <p className="mt-6 max-w-lg text-base leading-relaxed text-muted-foreground">
-            Étudiant en Bachelor Développeur Concepteur d&apos;Applications.
-            Passionné par le développement informatique, la conception des solutions prospères et durables dans le temps.
+            Je conçois des API REST professionnelles, des boutiques Shopify et des
+            applications web rapides, fiables et faciles à faire évoluer, pour les
+            indépendants, TPE et PME. Un interlocuteur
+            unique, du premier échange à la mise en ligne.
           </p>
           <div className="mt-8 flex gap-8">
             {[
-              { value: "5+", label: "Projets" },
-              { value: "1", label: "Stage" },
-              { value: "3+", label: "Certifications" },
+              { value: "5+", label: "Projets livrés" },
+              { value: "48h", label: "Délai de réponse" },
+              { value: "100%", label: "Sur mesure" },
             ].map((stat) => (
               <div key={stat.label} className="text-center">
-                <p className="text-3xl font-bold text-blue-500">{stat.value}</p>
+                <p className="text-3xl font-bold text-blue-600">{stat.value}</p>
                 <p className="text-xs text-muted-foreground">{stat.label}</p>
               </div>
             ))}
@@ -84,17 +87,23 @@ export function HeroSection() {
               className="bg-blue-600 hover:bg-blue-700 text-white"
               onClick={() =>
                 document
+                  .getElementById("contact")
+                  ?.scrollIntoView({ behavior: "smooth" })
+              }
+            >
+              <CalendarCheck size={16} className="mr-2" />
+              Prendre rendez-vous
+            </Button>
+            <Button
+              size="lg"
+              variant="outline"
+              onClick={() =>
+                document
                   .getElementById("projets")
                   ?.scrollIntoView({ behavior: "smooth" })
               }
             >
-              Voir mes projets
-            </Button>
-            <Button size="lg" variant="outline" asChild>
-              <a href="/cv/CV_Lucas_Narguet.pdf" download rel="noopener noreferrer">
-                <Download size={16} className="mr-2" />
-                Télécharger mon CV
-              </a>
+              Voir mes réalisations
             </Button>
             <Button size="lg" variant="ghost" asChild>
               <a
@@ -126,8 +135,8 @@ export function HeroSection() {
             <div className="p-5 font-mono text-sm leading-relaxed">
               <TerminalLine prompt="$ whoami" output="Lucas Narguet" delay={0.3} />
               <TerminalLine
-                prompt="$ cat formation.txt"
-                output="Bachelor Développeur Concepteur d'Applications"
+                prompt="$ cat offre.txt"
+                output="API REST · Shopify · Applications web · Sites vitrines"
                 delay={0.6}
               />
               <TerminalBlock
@@ -136,13 +145,15 @@ export function HeroSection() {
                 content={`{
   "frontend": ["React", "Next.js", "TypeScript", "Tailwind"],
   "backend": ["Node.js", "Java", "Python", "PHP"],
+  "api": ["REST", "JWT", "OpenAPI"],
+  "e-commerce": ["Shopify"],
   "database": ["PostgreSQL", "MySQL", "MongoDB"],
   "devops": ["Docker", "Git", "Linux"]
 }`}
               />
               <TerminalLine
                 prompt="$ echo $STATUS"
-                output="✓ Disponible pour de nouvelle opportunités"
+                output="✓ Disponible pour de nouvelles missions"
                 delay={1.2}
                 outputClass="text-green-400"
               />

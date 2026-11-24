@@ -15,9 +15,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Lucas Narguet - Portfolio",
+  title: "Lucas Narguet - Développeur web freelance",
   description:
-    "Portfolio de Lucas Narguet, étudiant en Bachelor Développeur Concepteur d'Applications.",
+    "Lucas Narguet, développeur web freelance : API REST professionnelles, boutiques Shopify, applications web sur mesure et sites vitrines. Prenez rendez-vous en ligne.",
   verification: {
     google: "5UQaFVotNae_TorrrosApNwnyigAH8xGJiKUyrrbzdo"
   }
@@ -35,8 +35,7 @@ export default function RootLayout({
       >
         <ThemeProvider
           attribute="class"
-          defaultTheme="dark"
-          enableSystem
+          forcedTheme="light"
           disableTransitionOnChange
         >
           {children}

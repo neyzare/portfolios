@@ -6,7 +6,7 @@ export function Footer() {
       <Separator className="mb-8" />
       <div className="flex flex-col items-center justify-between gap-4 text-sm text-muted-foreground sm:flex-row">
         <p className="font-medium text-foreground">
-          Lucas Narguet <span className="text-blue-500">.</span>
+          Lucas Narguet <span className="text-blue-600">.</span>
         </p>
         <p>Fait main - 2026</p>
         <div className="flex gap-4">

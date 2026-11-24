@@ -1,7 +1,6 @@
 "use client";
 
 import { useRef, useState, useEffect } from "react";
-import { useTheme } from "next-themes";
 import { cn } from "@/lib/utils";
 import {
   motion,
@@ -14,21 +13,19 @@ import {
   Home,
   User,
   Code2,
-  GraduationCap,
+  Briefcase,
   FolderKanban,
-  Mail,
-  Sun,
-  Moon,
+  CalendarCheck,
   Linkedin,
 } from "lucide-react";
 
 const navItems = [
   { id: "accueil", label: "Accueil", icon: Home },
-  { id: "profil", label: "Profil", icon: User },
+  { id: "services", label: "Services", icon: Briefcase },
+  { id: "projets", label: "Réalisations", icon: FolderKanban },
   { id: "competences", label: "Compétences", icon: Code2 },
-  { id: "parcours", label: "Parcours", icon: GraduationCap },
-  { id: "projets", label: "Projets", icon: FolderKanban },
-  { id: "contact", label: "Contact", icon: Mail },
+  { id: "profil", label: "À propos", icon: User },
+  { id: "contact", label: "Rendez-vous", icon: CalendarCheck },
 ];
 
 function useDockItemScale(
@@ -69,8 +66,8 @@ function DockItem({
       className={cn(
         "group relative flex h-10 w-10 items-center justify-center rounded-xl transition-colors",
         isActive
-          ? "bg-blue-500/15 text-blue-500"
-          : "text-muted-foreground hover:bg-white/10 hover:text-foreground"
+          ? "bg-blue-500/15 text-blue-600"
+          : "text-muted-foreground hover:bg-muted hover:text-foreground"
       )}
     >
       <Icon size={18} strokeWidth={isActive ? 2.5 : 2} />
@@ -106,7 +103,7 @@ function DockAction({
       ref={ref}
       style={{ scale }}
       onClick={onClick}
-      className="group relative flex h-10 w-10 items-center justify-center rounded-xl text-muted-foreground transition-colors hover:bg-white/10 hover:text-foreground"
+      className="group relative flex h-10 w-10 items-center justify-center rounded-xl text-muted-foreground transition-colors hover:bg-muted hover:text-foreground"
     >
       <Icon size={18} />
       <span className="pointer-events-none absolute -top-9 left-1/2 -translate-x-1/2 whitespace-nowrap rounded-md bg-foreground px-2.5 py-1 text-xs font-medium text-background opacity-0 shadow-lg transition-opacity group-hover:opacity-100">
@@ -127,11 +124,7 @@ function DockAction({
 
 export function DockNav() {
   const [activeSection, setActiveSection] = useState("accueil");
-  const { theme, setTheme } = useTheme();
-  const [mounted, setMounted] = useState(false);
   const mouseX = useMotionValue(Infinity);
-
-  useEffect(() => setMounted(true), []);
 
   useEffect(() => {
     const observer = new IntersectionObserver(
@@ -160,7 +153,7 @@ export function DockNav() {
         initial={{ y: 80, opacity: 0 }}
         animate={{ y: 0, opacity: 1 }}
         transition={{ type: "spring", stiffness: 200, damping: 20, delay: 0.3 }}
-        className="flex items-center gap-1 rounded-2xl border border-white/[0.08] bg-background/60 px-3 py-2 shadow-[0_8px_32px_rgba(0,0,0,0.4)] backdrop-blur-xl dark:border-white/[0.08] dark:bg-black/50"
+        className="flex items-center gap-1 rounded-2xl border border-border bg-background/80 px-3 py-2 shadow-[0_8px_32px_rgba(0,0,0,0.12)] backdrop-blur-xl dark:bg-black/50"
       >
         {navItems.map(({ id, label, icon }) => (
           <DockItem
@@ -172,21 +165,13 @@ export function DockNav() {
             mouseX={mouseX}
           />
         ))}
-        <div className="mx-1 h-8 w-px bg-white/10" />
+        <div className="mx-1 h-8 w-px bg-border" />
         <DockAction
           icon={Linkedin}
           label="LinkedIn"
-          href="https://linkedin.com/in/lucas-narguet"
+          href="https://www.linkedin.com/in/lucas-narguet-826458294/"
           mouseX={mouseX}
         />
-        {mounted && (
-          <DockAction
-            icon={theme === "dark" ? Sun : Moon}
-            label={theme === "dark" ? "Mode clair" : "Mode sombre"}
-            onClick={() => setTheme(theme === "dark" ? "light" : "dark")}
-            mouseX={mouseX}
-          />
-        )}
       </motion.div>
     </div>
   );

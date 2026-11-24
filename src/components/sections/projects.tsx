@@ -22,7 +22,6 @@ const projects: Project[] = [
       "Application web complète de gestion avec authentification, CRUD et dashboard. Développée dans le cadre de ma formation.",
     category: "formation",
     tags: ["React", "Node.js", "PostgreSQL", "Express"],
-    github: "#",
   },
   {
     title: "Portfolio Personnel",
@@ -30,8 +29,6 @@ const projects: Project[] = [
       "Ce portfolio que vous consultez actuellement, conçu avec Next.js et shadcn/ui pour présenter mes compétences et réalisations.",
     category: "personnel",
     tags: ["Next.js", "Tailwind CSS", "Framer Motion", "shadcn/ui"],
-    github: "#",
-    demo: "#",
   },
   {
     title: "API REST",
@@ -39,7 +36,6 @@ const projects: Project[] = [
       "API RESTful complète avec documentation Swagger, authentification JWT et tests unitaires.",
     category: "formation",
     tags: ["Java", "Spring Boot", "MySQL", "Swagger"],
-    github: "#",
   },
   {
     title: "Finantrack - Application de Suivi Financier",
@@ -47,7 +43,6 @@ const projects: Project[] = [
       "Application mobile cross-platform avec interface intuitive et fonctionnalités hors-ligne.",
     category: "personnel",
     tags: ["React Native", "TypeScript", "Firebase"],
-    github: "#",
   },
   {
     title: "Alternance - Entreprise",
@@ -93,11 +88,11 @@ export function ProjectsSection() {
         viewport={{ once: true, margin: "-100px" }}
         transition={{ duration: 0.6 }}
       >
-        <p className="text-sm font-medium uppercase tracking-widest text-blue-500">
-          04 - Réalisations
+        <p className="text-sm font-medium uppercase tracking-widest text-blue-600">
+          02 - Réalisations
         </p>
         <h2 className="mt-2 text-4xl font-bold tracking-tight sm:text-5xl">
-          Projets
+          Projets réalisés
         </h2>
 
         <div className="mt-8 flex flex-wrap gap-2">

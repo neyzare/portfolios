@@ -52,7 +52,7 @@ export function EducationSection() {
         viewport={{ once: true, margin: "-100px" }}
         transition={{ duration: 0.6 }}
       >
-        <p className="text-sm font-medium uppercase tracking-widest text-blue-500">
+        <p className="text-sm font-medium uppercase tracking-widest text-blue-600">
           03 - Formation
         </p>
         <h2 className="mt-2 text-4xl font-bold tracking-tight sm:text-5xl">
@@ -81,7 +81,7 @@ export function EducationSection() {
                       <p className="text-sm text-muted-foreground">{item.school}</p>
                     </div>
                     {item.status && (
-                      <Badge className="bg-blue-500/10 text-blue-500 border-blue-500/20 hover:bg-blue-500/20">
+                      <Badge className="bg-blue-500/10 text-blue-600 border-blue-500/20 hover:bg-blue-500/20">
                         {item.status}
                       </Badge>
                     )}

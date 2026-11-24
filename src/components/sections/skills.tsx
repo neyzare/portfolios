@@ -9,12 +9,12 @@ const skillCategories = [
   {
     title: "Front-end",
     icon: Monitor,
-    skills: ["React", "Next.js", "TypeScript", "JavaScript", "HTML/CSS", "Tailwind CSS", "Angular"],
+    skills: ["React", "Next.js", "TypeScript", "JavaScript", "HTML/CSS", "Tailwind CSS", "Angular", "Shopify"],
   },
   {
     title: "Back-end",
     icon: Server,
-    skills: ["Node.js", "Java", "Python", "PHP", "Spring Boot", "Express.js", "API REST"],
+    skills: ["Node.js", "Java", "Python", "PHP", "Spring Boot", "Express.js", "API REST", "JWT / OAuth", "OpenAPI / Swagger"],
   },
   {
     title: "Base de Données",
@@ -37,8 +37,8 @@ export function SkillsSection() {
         viewport={{ once: true, margin: "-100px" }}
         transition={{ duration: 0.6 }}
       >
-        <p className="text-sm font-medium uppercase tracking-widest text-blue-500">
-          02 - Savoir-faire
+        <p className="text-sm font-medium uppercase tracking-widest text-blue-600">
+          03 - Savoir-faire
         </p>
         <h2 className="mt-2 text-4xl font-bold tracking-tight sm:text-5xl">
           Compétences
@@ -58,7 +58,7 @@ export function SkillsSection() {
                   <div className="flex items-center justify-between">
                     <div className="flex items-center gap-3">
                       <div className="rounded-lg bg-blue-500/10 p-2">
-                        <category.icon size={20} className="text-blue-500" />
+                        <category.icon size={20} className="text-blue-600" />
                       </div>
                       <CardTitle className="text-base">{category.title}</CardTitle>
                     </div>
