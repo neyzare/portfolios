@@ -1,48 +1,63 @@
-import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
-import { ThemeProvider } from "@/components/theme-provider";
+import type { Metadata, Viewport } from "next";
+import { IBM_Plex_Mono, Rubik } from "next/font/google";
+import Link from "next/link";
+import { GoogleAnalytics } from "@next/third-parties/google";
+import { Formulaire } from "@/components/formulaire";
 import "./globals.css";
-import {GoogleAnalytics} from "@next/third-parties/google";
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
+const rubik = Rubik({ variable: "--font-rubik", subsets: ["latin"] });
+const plexMono = IBM_Plex_Mono({
+  variable: "--font-plex-mono",
   subsets: ["latin"],
-});
-
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
+  weight: ["400", "600"],
 });
 
 export const metadata: Metadata = {
-  title: "Lucas Narguet - Développeur web freelance",
+  metadataBase: new URL("https://lucasnarguet.fr"),
+  title: {
+    default: "Lucas Narguet, développeur web freelance",
+    template: "%s - Lucas Narguet",
+  },
   description:
-    "Lucas Narguet, développeur web freelance : API REST professionnelles, boutiques Shopify, applications web sur mesure et sites vitrines. Prenez rendez-vous en ligne.",
+    "Développeur web freelance : sites vitrines, boutiques Shopify, applications sur mesure et automatisations pour indépendants, TPE et PME. Premier appel gratuit, devis sous 48 h.",
   verification: {
-    google: "5UQaFVotNae_TorrrosApNwnyigAH8xGJiKUyrrbzdo"
-  }
+    google: "5UQaFVotNae_TorrrosApNwnyigAH8xGJiKUyrrbzdo",
+  },
 };
 
-export default function RootLayout({
-  children,
-}: Readonly<{
-  children: React.ReactNode;
-}>) {
-  return (
-    <html lang="fr" suppressHydrationWarning>
-      <body
-        className={`${geistSans.variable} ${geistMono.variable} font-sans antialiased`}
-      >
-        <ThemeProvider
-          attribute="class"
-          forcedTheme="light"
-          disableTransitionOnChange
-        >
-          {children}
-        </ThemeProvider>
-      <GoogleAnalytics gaId={"G-5Z94JH0Y32"}/>
-      </body>
+export const viewport: Viewport = { themeColor: "#ffffff" };
 
+export default function RootLayout({ children }: { children: React.ReactNode }) {
+  return (
+    <html
+      lang="fr"
+      className={`${rubik.variable} ${plexMono.variable}`}
+      data-scroll-behavior="smooth"
+    >
+      <body>
+        <a className="evitement" href="#contenu">
+          Aller au contenu
+        </a>
+        <header className="entete">
+          <Link href="/">Lucas Narguet</Link>
+          <nav aria-label="Navigation principale">
+            <Link href="/#projets">Projets</Link>
+            <Link href="/#questions">Questions</Link>
+            <Link href="/#moi">Moi</Link>
+            <a href="#ecrire">M&apos;écrire</a>
+          </nav>
+        </header>
+        <main id="contenu">{children}</main>
+        <section id="ecrire" className="ecrire">
+          <h2 className="vh">M&apos;écrire</h2>
+          <Formulaire />
+        </section>
+        <footer className="pied">
+          <span>Lucas Narguet, développeur web freelance</span>
+          <a href="#contenu">Revenir en haut</a>
+        </footer>
+        <GoogleAnalytics gaId="G-5Z94JH0Y32" />
+      </body>
     </html>
   );
 }
