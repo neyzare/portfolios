@@ -15,11 +15,11 @@ const plexMono = IBM_Plex_Mono({
 export const metadata: Metadata = {
   metadataBase: new URL("https://lucasnarguet.fr"),
   title: {
-    default: "Lucas Narguet, développeur web freelance",
+    default: "Lucas Narguet, développeur full-stack freelance",
     template: "%s - Lucas Narguet",
   },
   description:
-    "Développeur web freelance : sites vitrines, boutiques Shopify, applications sur mesure et automatisations pour indépendants, TPE et PME. Premier appel gratuit, devis sous 48 h.",
+    "Développeur full-stack freelance : sites vitrines, boutiques Shopify, applications sur mesure et automatisations pour indépendants, TPE et PME. Premier appel gratuit, devis sous 48 h.",
   verification: {
     google: "5UQaFVotNae_TorrrosApNwnyigAH8xGJiKUyrrbzdo",
   },
@@ -53,7 +53,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <Formulaire />
         </section>
         <footer className="pied">
-          <span>Lucas Narguet, développeur web freelance</span>
+          <span>Lucas Narguet, développeur full-stack freelance</span>
           <a href="#contenu">Revenir en haut</a>
         </footer>
         <GoogleAnalytics gaId="G-5Z94JH0Y32" />
