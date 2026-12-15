@@ -60,7 +60,7 @@ export default function Accueil() {
           solution.
         </h1>
         <p>
-          Lucas Narguet, développeur full stack freelance. Sites, applications et automatisations
+          Lucas Narguet, développeur full-stack freelance. Sites, applications et automatisations
           pour les indépendants et les petites entreprises.
         </p>
         <p>
